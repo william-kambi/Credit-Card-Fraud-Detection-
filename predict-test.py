@@ -7,7 +7,7 @@ if len(sys.argv) > 1 and sys.argv[1] == "local":
 else:
     
     host = 'fraud-serving-env.eba-xxxxxxxx.eu-west-1.elasticbeanstalk.com'
-url = "http://127.0.0.1:9696/predict"
+url = f"http://{host}/predict"
 print(f"Using endpoint {url}\n")
 
 # Transaction 
