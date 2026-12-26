@@ -1,6 +1,6 @@
 # Credit Card Fraud Detection
 
-![Credit Card Fraud Detection](Images/Credit Card Fraud Detection.png)
+![credit card fraud detection](./Images/Credit%20Card%20Fraud%20Detection%20.png)
 
 ## Table of Contents
 1. [Problem Description](#problem-description)
