@@ -27,9 +27,6 @@ This project predicts the **probability that a card transaction is fraudulent**,
 ## Data Processing
 
 The data comes from the Kaggle dataset [Credit Card Fraud Detection 2026](https://www.kaggle.com/datasets/uditjain13/credit-card-fraud-detection-2026): 20,000 transactions, 26 columns, no missing values. Only **1.7%** of the transactions are fraudulent (339 cases), so the classes are heavily imbalanced and accuracy would be a misleading metric.
-
-> **Note:** according to the dataset card, the data is **fully synthetic** (generated for machine-learning practice) and is not derived from any real cardholder, bank or transaction.
-
 The dataset includes:
 - **Features**: transaction details (amount, merchant category, channel, authentication method, time of day), card and customer details (card type and age, customer age, account balance), and behavioural and risk signals (velocity score, VPN use, IP/country mismatch, billing/shipping mismatch, CVV retries, merchant risk score, AI-generated scam flag).
 - **Target**: `is_fraud`, a binary variable (1 = fraudulent, 0 = legitimate).
