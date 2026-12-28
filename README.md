@@ -145,7 +145,7 @@ The service has been deployed on AWS Elastic Beanstalk (region `eu-north-1`) and
 If you would like to test the deployment:
 
 1. Create your own AWS Elastic Beanstalk environment using the commands below (the `Dockerfile` is all that Elastic Beanstalk needs).
-2. Alternatively, contact me on [LinkedIn](https://www.linkedin.com/in/william-kambi/) so I can relaunch the AWS environment for testing purposes. The environment was running when the screenshots below were taken and has since been terminated to avoid costs.
+2. Alternatively, contact me on [LinkedIn](https://www.linkedin.com/in/william-kambi/) so I can relaunch the AWS environment for testing purposes. The environment was running when the screenshots below were taken and has since been terminated.
 
 ### Illustrated Steps for AWS Elastic Beanstalk Deployment
 1. Elastic Beanstalk initialisation
@@ -192,5 +192,3 @@ To reproduce this project:
 
 ## Limitations
 - **Few fraud cases.** There are 339 frauds in total and about 70 in the validation and test sets, so the metrics carry a few points of uncertainty.
-- **No timestamp.** Real fraud systems are validated over time (train on the past, test on the future) because fraud patterns drift. This dataset only has the hour and the day of the week, so a stratified random split was used.
-- **Decision threshold.** The cut-off in `predict.py` should be chosen with the real cost of a missed fraud and of a false alarm.
