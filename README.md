@@ -22,7 +22,7 @@
 
 Card fraud costs banks, merchants and customers billions every year, and fraudsters keep changing their tactics (VPNs, mismatched billing and shipping details, even AI-generated scams). Blocking every suspicious payment is not an option either, because each false alarm declines a legitimate customer.
 
-This project predicts the **probability that a card transaction is fraudulent**, so a payment system can approve it, challenge it (for example with a one-time password) or block it in real time. The model is deployed as a web service (Flask, Docker, AWS Elastic Beanstalk).
+This project predicts the **probability that a card transaction is fraudulent**, so a payment system can approve it, challenge it,  or block it in real time. The model is deployed as a web service (Flask, Docker, AWS Elastic Beanstalk).
 
 ## Data Processing
 

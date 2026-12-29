@@ -1,5 +1,5 @@
 import requests
-import random, json, sys
+import random, sys
 
 # Environment check
 if len(sys.argv) > 1 and sys.argv[1] == "local":
