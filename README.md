@@ -45,28 +45,10 @@ Main findings from the EDA:
 
 ## Model Training
 
-The following models were trained and tuned on the validation set:
+The following models were tested:
 - Logistic Regression.
 - Decision Tree.
 - Ensemble Models (Random Forest, XGBoost).
-
-Because fraud is rare, models are compared with **ROC AUC** and **PR AUC** (average precision), not accuracy.
-
-| Model | Tuned parameters | Validation ROC AUC |
-|---|---|---|
-| Logistic Regression | `C = 0.01` (standardised features) | ~0.95 |
-| XGBoost | `eta = 0.1`, `max_depth = 2`, `min_child_weight = 1`, 104 rounds | ~0.94 |
-| Random Forest | `n_estimators = 100`, `max_depth = 7`, `min_samples_leaf = 5` | ~0.92 |
-| Decision Tree | `max_depth = 10`, `min_samples_leaf = 100` | ~0.87 |
-
-**Final model: logistic regression.** It has the highest validation AUC, XGBoost is very close behind (the gap is within the noise of a validation set with only about 70 fraud cases), and it is the simplest model to serve and explain. It is retrained on the full training set (train + validation) and evaluated once on the untouched test set:
-
-| Metric | Test set |
-|---|---|
-| ROC AUC | 0.943 |
-| PR AUC | 0.410 (a random model would score about 0.017) |
-
-The service returns a fraud probability and a decision (`fraud`). The decision threshold is set at the top of `predict.py` (`threshold = 0.1`). With only 1.7% fraud, the usual 0.5 cut-off flags almost nothing, so a lower threshold is used. The right value is a business choice that depends on the cost of a missed fraud against the cost of a false alarm.
 
 ## Deployment
 
