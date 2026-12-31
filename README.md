@@ -1,4 +1,3 @@
-# Credit Card Fraud Detection
 
 ![credit card fraud detection](./Images/Credit%20Card%20Fraud%20Detection%20.png)
 
