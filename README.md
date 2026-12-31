@@ -97,6 +97,16 @@ The request body is a JSON object with the 24 transaction fields (see `predict-t
   uv sync
   ```
 
+To activate the environment:
+```bash
+source .venv/Scripts/activate   # Windows (Git Bash)
+source .venv/bin/activate       # macOS / Linux
+```
+Or skip activation and prefix commands with `uv run`. To open the notebook:
+```bash
+uv run jupyter notebook
+```
+
 - Key files:
   - `pyproject.toml` and `uv.lock`: dependency list and exact versions (scikit-learn is pinned, because the model is stored as a pickle).
   - `Dockerfile`: for containerization.
